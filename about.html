@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos de MONOLITH</title>
+  <meta name="description" content="MONOLITH, association loi 1901 dédiée aux musiques électroniques, à la culture et aux projets artistiques, pédagogiques et techniques.">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #080808;
+      color: #f5f5f5;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+    }
+
+    .logo {
+      width: min(250px, 70vw);
+      height: auto;
+      object-fit: contain;
+      filter: brightness(0) invert(1);
+      margin: 0 auto 24px;
+      display: block;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .description p {
+      color: #d0d0d0;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .description p + p {
+      margin-top: 16px;
+    }
+
+    .association {
+      margin-top: 30px;
+      padding-top: 24px;
+      border-top: 1px solid #444;
+      color: #b0b0b0;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    h2 {
+      color: #f5f5f5;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .address {
+      margin-top: 10px;
+    }
+
+    .link {
+      display: block;
+      width: 100%;
+      margin-top: 32px;
+      padding: 18px 20px;
+      border: 1px solid #444;
+      border-radius: 4px;
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: 0.2s ease;
+    }
+
+    .link:hover,
+    .link:focus-visible {
+      background: #fff;
+      color: #080808;
+      border-color: #fff;
+    }
+
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      color: #999;
+      font-size: 11px;
+      letter-spacing: 2px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 500px) {
+      body {
+        padding: 30px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <img class="logo" src="monolith_logo.svg" alt="Logo Monolith">
+    <h1>À propos de MONOLITH</h1>
+
+    <section class="description" aria-label="Mission et activités">
+      <p>MONOLITH est une association culturelle et artistique à but non lucratif dont la mission est de promouvoir les musiques électroniques et de favoriser l'accès à la culture.</p>
+      <p>L'association organise des événements musicaux et culturels, accompagne des artistes et collectifs, et développe des projets pédagogiques et techniques autour de la production événementielle.</p>
+    </section>
+
+    <section class="association" aria-labelledby="association-title">
+      <h2 id="association-title">Informations associatives</h2>
+      <p>MONOLITH - Association loi 1901<br>
+        RNA : W952016503<br>
+        SIREN : 132765686</p>
+      <p class="address">Siège social : Maison des Associations<br>
+        50 rue Abel Fauveau<br>
+        95170 Deuil-la-Barre, France</p>
+    </section>
+
+    <a class="link" href="index.html">Retour à l'accueil</a>
+    <footer>© 2026 Monolith — Tous droits réservés.</footer>
+  </main>
+</body>
+</html>
