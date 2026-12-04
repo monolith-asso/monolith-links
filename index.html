@@ -123,6 +123,21 @@
       letter-spacing: 2px;
     }
 
+    .about-link {
+      display: inline-block;
+      margin-bottom: 12px;
+      color: #b0b0b0;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .about-link:hover,
+    .about-link:focus-visible {
+      color: #fff;
+    }
+
     @media (max-width: 500px) {
       body {
         padding: 30px 18px;
@@ -215,7 +230,8 @@
     </div>
 
     <footer class="footer">
-      © 2026 Monolith — Tous droits réservés.
+      <a class="about-link" href="about.html">À propos de MONOLITH</a>
+      <div>© 2026 Monolith — Tous droits réservés.</div>
     </footer>
 
   </main>
